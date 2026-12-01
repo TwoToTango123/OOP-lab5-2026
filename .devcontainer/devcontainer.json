@@ -1,0 +1,17 @@
+{
+    "name": "MAI OOP Lab 05",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/cpp_training/lab05,type=bind",
+    "workspaceFolder": "/workspaces/cpp_training/lab05",
+    "remoteUser": "vscode",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-vscode.cpptools",
+                "ms-vscode.cmake-tools"
+            ]
+        }
+    }
+}
